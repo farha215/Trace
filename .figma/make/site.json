@@ -1,0 +1,10 @@
+{
+  "description": "This UPI app offers users a minimalist interface to track income and expenses with insightful analytics, pie charts, and seamless money transfer features.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
