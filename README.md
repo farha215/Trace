@@ -18,6 +18,12 @@ Trace has two parts that work together:
 - **The wallet (physical object: reminder and presence).** A wooden wallet with a large e-ink display that shows only what matters, such as your balance or spending progress, with what's shown controlled from the app. QR codes are scanned with the wallet and payments are confirmed on a physical keypad, which adds a little friction so spending becomes more intentional without losing convenience. Each case is carved from scrapped wood.
 - **The app (control and understanding).** The companion app is the subject of this repo.
 
+### From sketch to render
+
+![Early sketch of the wallet](./docs/screenshots/wallet-sketch.png)
+
+https://github.com/farha215/trace/raw/main/docs/wallet-demo.mp4
+
 ## App features
 
 - Week and month spending views you can switch between instantly
