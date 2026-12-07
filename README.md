@@ -56,6 +56,3 @@ Bhakti Agrawal · Nitya Kaslay · Farha P.K · Nathan Chandy
 
 **My role:** Designed and built the Trace web app end to end (screens, interactions, and the working prototype), and contributed to the ideation of the overall concept with the team.
 
-## What we learned
-
-[1 to 3 lines: the hardest design decision, what the judges said, or what you'd build next.]
