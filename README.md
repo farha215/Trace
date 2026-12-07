@@ -21,11 +21,9 @@ Trace has two parts that work together:
 ### From sketch to render
 
 ![Early sketch of the wallet](wallet-sketch.png)
-
-https://github.com/farha215/Trace/raw/main/docs/wallet-demo.mp4
+https://github.com/user-attachments/assets/144fa255-308f-47d5-870c-96d563019b0b
 
 ## App features
-
 - Week and month spending views you can switch between instantly
 - Category breakdown of where your money goes
 - QR-based send and request from the home screen
