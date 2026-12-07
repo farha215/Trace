@@ -20,7 +20,7 @@ Trace has two parts that work together:
 
 ### From sketch to render
 
-![Early sketch of the wallet](./docs/screenshots/wallet-sketch.png)
+![Early sketch of the wallet](wallet-sketch.png)
 
 https://github.com/farha215/Trace/raw/main/docs/wallet-demo.mp4
 
