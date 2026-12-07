@@ -1,4 +1,3 @@
-<img width="560" height="315" alt="wallet-demo" src="https://github.com/user-attachments/assets/95fac88c-9159-4ec0-8089-af6bcc3783f7" />
 # Trace
 
 **A calm, tactile way to feel your spending again.**
