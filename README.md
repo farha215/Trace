@@ -1,3 +1,4 @@
+<img width="560" height="315" alt="wallet-demo" src="https://github.com/user-attachments/assets/95fac88c-9159-4ec0-8089-af6bcc3783f7" />
 # Trace
 
 **A calm, tactile way to feel your spending again.**
@@ -21,7 +22,7 @@ Trace has two parts that work together:
 ### From sketch to render
 
 ![Early sketch of the wallet](wallet-sketch.png)
-https://github.com/user-attachments/assets/144fa255-308f-47d5-870c-96d563019b0b
+<img width="560" height="315" alt="wallet-demo" src="https://github.com/user-attachments/assets/c9c7c098-011c-4203-8816-ff8baab904a7" />
 
 ## App features
 - Week and month spending views you can switch between instantly
