@@ -3,9 +3,7 @@
 **A calm, tactile way to feel your spending again.**
 Trace is a companion app for a wooden e-ink payment wallet, built by team **CRUX: Radical Simplicity** for **Envision 2026**.
 
-[Live prototype](https://pickle-poppy-70666641.figma.site/) · [Pitch deck](./docs/CRUX-pitch-deck.pdf)
-
-![Trace overview](./docs/screenshots/hero.png)
+[Live prototype](https://pickle-poppy-70666641.figma.site/) 
 
 ## The problem
 
