@@ -22,7 +22,7 @@ Trace has two parts that work together:
 
 ![Early sketch of the wallet](./docs/screenshots/wallet-sketch.png)
 
-https://github.com/farha215/trace/raw/main/docs/wallet-demo.mp4
+https://github.com/farha215/Trace/raw/main/docs/wallet-demo.mp4
 
 ## App features
 
@@ -46,7 +46,7 @@ React · TypeScript · Vite · React Router, generated and iterated in Figma Mak
 ## Run it locally
 
 ```bash
-git clone https://github.com/farha215/trace.git
+git clone https://github.com/farha215/Trace.git
 cd trace
 npm install
 npm run dev
